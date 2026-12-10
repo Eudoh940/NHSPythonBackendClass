@@ -1,0 +1,46 @@
+# summation using loop
+# total = 0
+# for number in range(1, 11):
+#     total += number  # This is a shorthand for total = total + number
+# print(f"Total: {total}")
+
+#counting items
+# count = 0
+# for number in range(1, 11):
+#     if number % 2 == 0:  # Check if the number is even
+#         print(f"{number} is even")
+        
+
+
+# count = 0
+# for number in range(1, 11):
+#     if number % 2 == 1:  # Check if the number is odd
+#         print(f"{number} is odd")
+        
+        
+# Finding the largest number in a list
+
+numbers = [15, 30, 8, 42, 19]
+largest = numbers[0]
+
+for number in numbers:
+    if number > largest:
+        largest = number
+print(f"The largest number is: {largest}")
+
+# Finding the smallest number in a list
+numbers = [15, 30, 8, 42, 19]
+smallest = numbers[0]
+
+for number in numbers:
+    if number < smallest:
+        smallest = number
+
+print(f"The smallest number is: {smallest}")
+
+# understanding nested loops through multiplication table
+for i in range(1, 13):  # Outer loop for rows
+    for j in range(1, 13):  # Inner loop for columns
+        product = i * j
+        print(f"{i} x {j} = {product}")
+    print()  # Print a newline after each row

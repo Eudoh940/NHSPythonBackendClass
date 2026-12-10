@@ -1,0 +1,64 @@
+# print(1)
+# print(2)
+# print(3)    
+# print(4)
+# print(5)
+
+# for number in [1, 2, 3, 4, 5]:
+#     print(number)
+    
+# for fruit in ["apple", "banana", "cherry", "kiwi", "mango", "orange", "pear", "grape", "pineapple", "plum"]:
+#     print(fruit)
+
+# for number in range(1, 101):
+#     print(number)
+    
+# for number in range (5):
+#     print(number)
+    
+# for number in range(0, 10, 2):
+#     print(number)
+
+# The while loop
+# the while loop is another type of loop in Python that allows you to repeatedly execute a block of code as long as a specified condition is true. Here's an example:
+
+
+# number = 1
+# while number <= 5:
+#     print(number)
+#     number += 1
+    
+
+# Nested loops are also possible, where you can have a loop inside another loop. Here's an example:
+# for row in range(1, 4):
+#     for column in range(1, 4):
+#         print(f"Row {row}, Column {column}")
+
+# The break statement is used to exit a loop prematurely when a certain condition is met. Here's an example:
+# for number in range(1, 10):
+#     if number == 7:
+#         break
+#     print(number)
+ 
+#The continue statement is used to skip the current iteration of a loop and move on to the next iteration. Here's an example:   
+# for number in range(1, 6):
+#     if number == 3:
+#         continue
+#     print(number)
+    
+#The pass statement is a placeholder that does nothing and is often used as a temporary placeholder for code that will be implemented later. Here's an example:
+# for number in range(5):
+#     pass
+
+# Avoiding infinite loops is important when using while loops. An infinite loop occurs when the condition of the loop never becomes false, causing the loop to run indefinitely. To avoid infinite loops, make sure to include a condition that will eventually become false or use a break statement to exit the loop when necessary. Here's an example of an infinite loop and how to avoid it:
+# Infinite loop example (do not run this code as it will run indefinitely)
+# number = 1
+# while number <= 5:
+#     print(number)
+#     number = number + 1  # Incrementing the number to avoid infinite loop
+    
+    
+number = int(input("Enter a number: "))
+for i in range(1, 13):
+    result = number * i
+    print(f"{number} x {i} = {result}")
